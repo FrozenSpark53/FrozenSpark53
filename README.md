@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey all, I'm FrozenSpark53
 
-<!--
-**FrozenSpark53/FrozenSpark53** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software architect who enjoys plants and running
 
-Here are some ideas to get you started:
+> Data engineer | TypeScript & Node.js. Currently learning Go. Japanese & Norwegian. 🛠️ 🎧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Bash, C++ & Python, TypeScript, Go, Ruby, Java & Kotlin
+
+### These days
+
+- 📍 Around Delhi
+- 🔨 Building an open-source library
+
+### Quick intro
+
+- 🗣️ Native Latvian, learning Romanian
+- 🔭 Currently building a tiny web service
+- 💬 Ask me about APIs
+- 📍 Based in Delhi
+
+_Cheers!_
